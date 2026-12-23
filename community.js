@@ -1,6 +1,6 @@
 (function () {
   const FORMSPREE = "https://formspree.io/f/xqpkryrn";
-  const SITE_URL = "https://sujanchandray.github.io/TigerAUDIO-site/";
+  const SITE_URL = "https://sujanchandray.github.io/tigeraudioi-site/";
   const form = document.getElementById("cta-form");
   const step1 = document.getElementById("cta-step-1");
   const step2 = document.getElementById("cta-step-2");
