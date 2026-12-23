@@ -141,6 +141,42 @@ main { max-width: 980px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
 
 .download-hero .fine { max-width: 34rem; margin-left: auto; margin-right: auto; }
 
+.download-gate {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.55rem;
+  width: min(100%, 420px);
+  margin: 1.25rem auto 0;
+  text-align: left;
+}
+
+.download-gate label {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.download-gate input {
+  width: 100%;
+  border: 1px solid var(--stroke);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  font: inherit;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--ink);
+}
+
+.download-gate .btn { width: 100%; cursor: pointer; }
+
+.gate-turnstile {
+  display: flex;
+  justify-content: center;
+  min-height: 70px;
+  margin: 0.35rem 0;
+}
+
+#gate-ready { margin-top: 1.25rem; }
+
 .features {
   display: grid;
   grid-template-columns: repeat(3, 1fr);

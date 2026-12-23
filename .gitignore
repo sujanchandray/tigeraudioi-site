@@ -4,3 +4,5 @@ Thumbs.db
 .env.*
 *.pem
 *.key
+workers/**/.wrangler/
+workers/**/node_modules/

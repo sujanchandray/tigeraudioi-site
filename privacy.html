@@ -37,7 +37,7 @@
       This policy explains how personal information is handled on the TigerAUDIOi download website and Community form.
       It covers this marketing site only. It is not the privacy notice for the TigerAUDIOi Windows app running on your computer.
     </p>
-    <p class="fine-print">Last updated: 16 December 2026</p>
+    <p class="fine-print">Last updated: 23 December 2026</p>
 
     <h2>Who we are</h2>
     <p>
@@ -49,6 +49,8 @@
     <p>We collect only what you choose to give us, plus limited technical data needed to run the site:</p>
     <ul>
       <li><strong>Community and contact forms.</strong> Message content, name, email, and related fields you enter.</li>
+      <li><strong>Download verification.</strong> Full name and email address, plus a one-time code sent to that email, before a website download starts.</li>
+      <li><strong>Human verification.</strong> Cloudflare Turnstile checks that the download request comes from a person. Turnstile may process technical signals needed for that check.</li>
       <li><strong>Download activity.</strong> When you fetch installer or portable files, GitHub may log standard request details for Releases hosting.</li>
       <li><strong>Technical logs.</strong> Standard hosting and form-service logs such as IP address, browser type, and time of request, used for security and reliability.</li>
     </ul>
@@ -58,6 +60,7 @@
     <ul>
       <li>To receive suggestions, compliments, and product reviews, and to improve TigerAUDIOi</li>
       <li>To reply when you leave an email address or ask for a conversation</li>
+      <li>To verify download requests and send the one-time code to the email address you provide</li>
       <li>To protect the site against abuse, spam, and security incidents</li>
       <li>To keep basic records of what was submitted and when</li>
     </ul>
@@ -66,7 +69,8 @@
     <h2>Where submissions go</h2>
     <p>
       Form submissions are delivered to the founder inbox through a form service (currently Formspree).
-      That provider processes the message so it can reach the inbox. Hosting for this static site (GitHub Pages) and
+      That provider processes the message so it can reach the inbox. Download verification uses Cloudflare Turnstile
+      and a verification service that emails the one-time code. Hosting for this static site (GitHub Pages) and
       download files (GitHub Releases) may also process requests needed to serve pages and binaries.
       Those providers act under their own privacy terms for the services they run.
     </p>
@@ -81,8 +85,9 @@
 
     <h2>Cookies and local storage</h2>
     <p>
-      This site may use limited browser storage for form convenience. Hosting or analytics tools, if enabled later,
-      may set cookies needed for security or basic usage measurement. You can clear site data in your browser at any time.
+      This site may use limited browser storage for form convenience and to remember a completed download verification
+      in the current browser session. Hosting or analytics tools, if enabled later, may set cookies needed for security
+      or basic usage measurement. You can clear site data in your browser at any time.
     </p>
 
     <h2>Sharing</h2>
