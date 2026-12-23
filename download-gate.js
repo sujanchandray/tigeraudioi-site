@@ -17,7 +17,6 @@
   var emailInput = document.getElementById("gate-email");
   var codeInput = document.getElementById("gate-code");
   var direct = document.getElementById("btn-direct");
-  var other = document.getElementById("btn-other");
   var challenge = "";
   var turnstileToken = "";
   var widgetId = null;
@@ -36,18 +35,13 @@
     if (portable) {
       title.textContent = "Portable ZIP is starting…";
       lede.textContent = "TigerAUDIOi portable for Windows. If nothing happens, use the button below.";
-      direct.textContent = "Download portable ZIP";
       direct.href = ZIP;
-      other.textContent = "Installer instead";
-      other.href = "download.html";
     } else {
       title.textContent = "Your download is starting…";
       lede.textContent = "TigerAUDIOi Setup for Windows. If nothing happens, use the button below.";
-      direct.textContent = "Download Setup.exe";
       direct.href = SETUP;
-      other.textContent = "Portable ZIP instead";
-      other.href = "download.html?asset=portable";
     }
+    direct.textContent = "Download";
     step1.hidden = true;
     step1.style.display = "none";
     step2.hidden = true;
