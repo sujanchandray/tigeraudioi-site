@@ -1,4 +1,4 @@
 window.TIGER_DOWNLOAD = {
-  turnstileSiteKey: "",
-  workerUrl: ""
+  turnstileSiteKey: "0x4AAAAAAG-FBIp9RSFpkQNM",
+  workerUrl: "https://tigeraudioi-download-gate.sujanray.workers.dev"
 };

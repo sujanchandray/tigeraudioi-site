@@ -93,17 +93,21 @@ async function verifyTurnstile(secret, token, ip) {
 }
 
 async function sendCodeEmail(env, email, name, code) {
-  const res = await fetch("https://api.resend.com/emails", {
+  const res = await fetch("https://api.brevo.com/v3/smtp/email", {
     method: "POST",
     headers: {
-      Authorization: "Bearer " + env.RESEND_API_KEY,
+      "api-key": env.BREVO_API_KEY,
+      Accept: "application/json",
       "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      from: env.MAIL_FROM,
-      to: [email],
+      sender: {
+        name: env.MAIL_FROM_NAME || "TigerAUDIOi",
+        email: env.MAIL_FROM
+      },
+      to: [{ email: email, name: name }],
       subject: "Your TigerAUDIOi download code",
-      text:
+      textContent:
         "Hello " + name + ",\n\n" +
         "Your TigerAUDIOi download verification code is: " + code + "\n\n" +
         "This code expires in 10 minutes. If you did not request a download, ignore this email.\n"

@@ -5,6 +5,6 @@ compatibility_date = "2026-12-01"
 # Set secrets after login:
 #   npx wrangler secret put TURNSTILE_SECRET
 #   npx wrangler secret put WORKER_SECRET
-#   npx wrangler secret put RESEND_API_KEY
+#   npx wrangler secret put BREVO_API_KEY
 #   npx wrangler secret put MAIL_FROM
 #   npx wrangler secret put FORMSPREE_URL
