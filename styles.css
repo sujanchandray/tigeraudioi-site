@@ -152,6 +152,11 @@ main { max-width: 980px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
   text-align: left;
 }
 
+.download-gate[hidden],
+#gate-ready[hidden] {
+  display: none !important;
+}
+
 .download-gate label {
   color: var(--muted);
   font-size: 0.92rem;

@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="styles.css?v=gate2" />
   <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 </head>
 <body>
@@ -44,14 +44,14 @@
         <button class="btn primary" type="submit" id="gate-continue">Continue</button>
       </form>
 
-      <form class="download-gate" id="gate-step-2" hidden novalidate>
+      <form class="download-gate" id="gate-step-2" hidden style="display:none" novalidate>
         <label for="gate-code">Email verification code</label>
         <input id="gate-code" name="code" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="6" required />
         <button class="btn primary" type="submit" id="gate-verify">Verify and download</button>
         <button class="btn ghost" type="button" id="gate-back">Back</button>
       </form>
 
-      <div class="cta-row" id="gate-ready" hidden>
+      <div class="cta-row" id="gate-ready" hidden style="display:none">
         <a class="btn primary" id="btn-direct" href="#">Download Setup.exe</a>
         <a class="btn ghost" id="btn-other" href="download.html?asset=portable">Portable ZIP instead</a>
       </div>
@@ -74,6 +74,6 @@
   <iframe id="dl-frame" title="Download" style="position:absolute;width:0;height:0;border:0;visibility:hidden" aria-hidden="true"></iframe>
 
   <script src="download-config.js"></script>
-  <script src="download-gate.js"></script>
+  <script src="download-gate.js?v=gate2"></script>
 </body>
 </html>

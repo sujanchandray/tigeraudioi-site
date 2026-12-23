@@ -49,8 +49,11 @@
       other.href = "download.html?asset=portable";
     }
     step1.hidden = true;
+    step1.style.display = "none";
     step2.hidden = true;
+    step2.style.display = "none";
     ready.hidden = false;
+    ready.style.display = "flex";
     var frame = document.getElementById("dl-frame");
     if (frame) frame.src = assetUrl;
   }
@@ -122,7 +125,9 @@
       }
       challenge = data.challenge;
       step1.hidden = true;
+      step1.style.display = "none";
       step2.hidden = false;
+      step2.style.display = "flex";
       codeInput.focus();
       setStatus("Enter the 6-digit code sent to your email.", true);
     } catch (err) {
@@ -159,7 +164,9 @@
 
   document.getElementById("gate-back").addEventListener("click", function () {
     step2.hidden = true;
+    step2.style.display = "none";
     step1.hidden = false;
+    step1.style.display = "flex";
     challenge = "";
     setStatus("", true);
   });
