@@ -185,7 +185,7 @@ main { max-width: 980px; margin: 0 auto; padding: 1rem 1.25rem 3rem; }
 
 .features {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 1rem;
   margin: 1rem 0 2rem;
 }

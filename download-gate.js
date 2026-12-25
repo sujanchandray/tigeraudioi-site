@@ -1,6 +1,6 @@
 (function () {
-  var SETUP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.1.0/TigerAUDIOi-Setup.exe";
-  var ZIP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.1.0/TigerAUDIOi-portable.zip";
+  var SETUP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-Setup.exe";
+  var ZIP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-portable.zip";
   var cfg = window.TIGER_DOWNLOAD || {};
   var params = new URLSearchParams(location.search);
   var portable = params.get("asset") === "portable";
