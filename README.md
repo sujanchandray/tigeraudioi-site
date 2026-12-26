@@ -8,8 +8,6 @@ Website downloads require full name, email, Cloudflare Turnstile, and an email v
 
 **Installer (1.3.0):** [TigerAUDIOi-Setup.exe](https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-Setup.exe)
 
-**Portable ZIP (1.3.0):** [TigerAUDIOi-portable.zip](https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-portable.zip)
-
 Note: GitHub’s automatic “Source code” release archives are this website repo only, not the private Windows app source. SmartScreen warnings clear only after Authenticode-signed releases (OV/EV code signing certificate).
 
 **Website:** https://sujanchandray.github.io/tigeraudioi-site/

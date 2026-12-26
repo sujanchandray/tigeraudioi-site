@@ -1,11 +1,8 @@
 (function () {
   var SETUP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-Setup.exe";
-  var ZIP = "https://github.com/sujanchandray/tigeraudioi-site/releases/download/v1.3.0/TigerAUDIOi-portable.zip";
   var cfg = window.TIGER_DOWNLOAD || {};
-  var params = new URLSearchParams(location.search);
-  var portable = params.get("asset") === "portable";
-  var assetUrl = portable ? ZIP : SETUP;
-  var assetName = portable ? "portable" : "setup";
+  var assetUrl = SETUP;
+  var assetName = "setup";
 
   var title = document.getElementById("download-title");
   var lede = document.getElementById("download-lede");
@@ -32,15 +29,9 @@
   }
 
   function startDownload() {
-    if (portable) {
-      title.textContent = "Portable ZIP is starting…";
-      lede.textContent = "TigerAUDIOi portable for Windows. If nothing happens, use the button below.";
-      direct.href = ZIP;
-    } else {
-      title.textContent = "Your download is starting…";
-      lede.textContent = "TigerAUDIOi Setup for Windows. If nothing happens, use the button below.";
-      direct.href = SETUP;
-    }
+    title.textContent = "Your download is starting…";
+    lede.textContent = "TigerAUDIOi Setup for Windows. If nothing happens, use the button below.";
+    direct.href = SETUP;
     direct.textContent = "Download";
     step1.hidden = true;
     step1.style.display = "none";
